@@ -1,0 +1,18 @@
+<script>
+function calculaIMC(peso, altura){
+    var imc = peso / (altura * altura);
+    return imc;
+}
+
+function mostra(frase){
+    document.write(frase + "<br>");
+}
+
+var peso = 75;
+var altura = 1.72;
+
+var imc = Math.round(calculaIMC(peso, altura));
+
+mostra("O IMC calculado é: " + imc);
+mostra("A diferença entre o meu IMC atual e o da obesidade severa é de: " + (35 - imc));
+</script>

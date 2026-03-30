@@ -1,0 +1,28 @@
+<script> 
+function calculaIMC(altura, peso){
+var imc = peso / (altura * altura);
+return imc;
+}
+
+
+var peso = 75;
+var altura = 1.75;
+var imc = calculaIMC(altura, peso)
+
+function mostra(texto) {
+    document.write(texto + "<br>");
+}
+
+
+
+mostra("MEU IMC E" + imc.tofixed(2));
+mostra(" ainda estou " + (imc - 18.5).toFixed(2)
+ + "pontos acima do limite da magreza.");
+
+
+
+
+
+
+
+</script>
