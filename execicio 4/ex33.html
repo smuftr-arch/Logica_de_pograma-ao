@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Média Final</title>
+</head>
+<body>
+
+<script>
+    // Entrada de dados
+    var nota1 = parseFloat(prompt("Digite a nota da primeira prova:"));
+    var nota2 = parseFloat(prompt("Digite a nota da segunda prova:"));
+    var nota3 = parseFloat(prompt("Digite a nota da terceira prova:"));
+
+    // Pesos
+    var peso1 = 2;
+    var peso2 = 3;
+    var peso3 = 5;
+
+    // Cálculo da média ponderada
+    var media = ((nota1 * peso1) + (nota2 * peso2) + (nota3 * peso3)) / (peso1 + peso2 + peso3);
+
+    // Exibir resultado
+    document.write("Média final: " + media.toFixed(2) + "<br>");
+
+    // Verificação de situação do aluno
+    if (media >= 7) {
+        document.write("Situação: Aprovado");
+    } else if (media >= 5) {
+        document.write("Situação: Recuperação");
+    } else {
+        document.write("Situação: Reprovado");
+    }
+</script>
+
+</body>
+</html>

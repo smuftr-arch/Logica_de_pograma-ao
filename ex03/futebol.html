@@ -1,0 +1,36 @@
+<script>
+
+function pulaLinha() {
+    document.write("<br>");
+}
+
+function mostra(frase) {
+    document.write(frase);
+    pulaLinha();
+}
+
+function calcularpontos(vitorias, empates, derrotas) {
+    return (vitorias * 3) + empates;
+}
+
+var vitorias = parseInt(prompt("Quantos jogos o CDC FC venceu?"));
+var empates = parseInt(prompt("Quantos jogos o CDC FC empatou?"));
+var derrotas = parseInt(prompt("Quantos jogos o CDC FC perdeu?"));
+
+var pontos = calcularpontos(vitorias, empates, derrotas);
+
+var vitoriasadversarios = parseInt(prompt("Quantos jogos o adversario venceu?"));
+var empatesadversarios = parseInt(prompt("Quantos jogos o adversario empatou?"));
+var derrotasadversarios = parseInt(prompt("Quantos jogos o adversario perdeu?"));
+
+var pontosadversarios = calcularpontos(vitoriasadiversarios, empatesadversarios, derrotasadversarios);
+
+if (pontos > pontosadversarios) {
+    mostra("nosso time esta melhor que o adversario");
+} else if (pontos < pontosadversarios) {
+    mostra("nosso time esta pior que o adversario");
+} else {
+    mostra("nosso time esta empatado com o adversario");
+}
+
+</script>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Comparação de Soma</title>
+</head>
+<body>
+
+<script>
+    var A = parseFloat(prompt("Digite o valor de A:"));
+    var B = parseFloat(prompt("Digite o valor de B:"));
+    var C = parseFloat(prompt("Digite o valor de C:"));
+    var soma = A + B;
+
+    document.write("A = " + A + "<br>");
+    document.write("B = " + B + "<br>");
+    document.write("C = " + C + "<br><br>");
+
+    if (soma > C) {
+        document.write("A soma de A + B é MAIOR que C");
+    } else if (soma < C) {
+        document.write("A soma de A + B é MENOR que C");
+    } else {
+        document.write("A soma de A + B é IGUAL a C");
+    }
+</script>
+
+</body>
+</html>

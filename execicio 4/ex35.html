@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado do Candidato</title>
+</head>
+<body>
+
+<script>
+    var nome = prompt("Digite o nome do candidato:");
+
+    var portugues = parseFloat(prompt("Digite a nota de Português:"));
+    var matematica = parseFloat(prompt("Digite a nota de Matemática:"));
+    var gerais = parseFloat(prompt("Digite a nota de Conhecimentos Gerais:"));
+
+    var media = (portugues + matematica + gerais) / 3;
+
+    document.write("Nome: " + nome + "<br>");
+    document.write("Português: " + portugues + "<br>");
+    document.write("Matemática: " + matematica + "<br>");
+    document.write("Conhecimentos Gerais: " + gerais + "<br>");
+    document.write("Média: " + media.toFixed(2) + "<br><br>");
+
+    if (media > 7) {
+        if (portugues >= 5) {
+            if (matematica >= 5) {
+                if (gerais >= 5) {
+                    document.write("Situação: Aprovado");
+                } else {
+                    document.write("Situação: Reprovado");
+                }
+            } else {
+                document.write("Situação: Reprovado");
+            }
+        } else {
+            document.write("Situação: Reprovado");
+        }
+    } else {
+        document.write("Situação: Reprovado");
+    }
+</script>
+
+</body>
+</html>

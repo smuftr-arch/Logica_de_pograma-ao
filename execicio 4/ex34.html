@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ordem Crescente</title>
+</head>
+<body>
+
+<script>
+    
+    var n1 = parseFloat(prompt("Digite o primeiro número:"));
+    var n2 = parseFloat(prompt("Digite o segundo número:"));
+    var n3 = parseFloat(prompt("Digite o terceiro número:"));
+
+    var menor, meio, maior;
+
+    if (n1 <= n2 && n1 <= n3) {
+        menor = n1;
+
+        if (n2 <= n3) {
+            meio = n2;
+            maior = n3;
+        } else {
+            meio = n3;
+            maior = n2;
+        }
+
+    } else if (n2 <= n3) {
+        menor = n2;
+
+        if (n1 <= n3) {
+            meio = n1;
+            maior = n3;
+        } else {
+            meio = n3;
+            maior = n1;
+        }
+
+    } else {
+        menor = n3;
+
+        if (n1 <= n2) {
+            meio = n1;
+            maior = n2;
+        } else {
+            meio = n2;
+            maior = n1;
+        }
+    }
+
+    document.write("Ordem crescente: " + menor + ", " + meio + ", " + maior);
+</script>
+
+</body>
+</html>

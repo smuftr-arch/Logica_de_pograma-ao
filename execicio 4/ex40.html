@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Compra de Peças</title>
+</head>
+<body>
+
+<script>
+
+    var cliente = prompt("Digite o nome do cliente:");
+
+    var qtdParafusos = parseFloat(prompt("Quantidade de parafusos:"));
+    var qtdPorcas = parseFloat(prompt("Quantidade de porcas:"));
+    var qtdArruelas = parseFloat(prompt("Quantidade de arruelas:"));
+
+    var precoParafuso = parseFloat(prompt("Preço unitário do parafuso:"));
+    var precoPorca = parseFloat(prompt("Preço unitário da porca:"));
+    var precoArruela = parseFloat(prompt("Preço unitário da arruela:"));
+
+
+    var totalParafuso = qtdParafusos * precoParafuso;
+    var totalPorca = qtdPorcas * precoPorca;
+    var totalArruela = qtdArruelas * precoArruela;
+
+    var totalBruto = totalParafuso + totalPorca + totalArruela;
+
+
+    var descontoParafuso = totalParafuso * 0.20;
+    var descontoPorca = totalPorca * 0.10;
+    var descontoArruela = totalArruela * 0.30;
+
+    var totalDesconto = descontoParafuso + descontoPorca + descontoArruela;
+
+    var totalPagar = totalBruto - totalDesconto;
+
+
+    document.write("Cliente: " + cliente + "<br><br>");
+
+    document.write("Parafusos: " + qtdParafusos + " | Total: R$ " + totalParafuso + "<br>");
+    document.write("Porcas: " + qtdPorcas + " | Total: R$ " + totalPorca + "<br>");
+    document.write("Arruelas: " + qtdArruelas + " | Total: R$ " + totalArruela + "<br><br>");
+
+    document.write("Total de desconto: R$ " + totalDesconto.toFixed(2) + "<br>");
+    document.write("Total a pagar: R$ " + totalPagar.toFixed(2));
+</script>
+
+</body>
+</html>

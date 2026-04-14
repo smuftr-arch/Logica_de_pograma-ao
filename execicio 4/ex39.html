@@ -1,0 +1,49 @@
+|<!DOCTYPE html>
+<html>
+<head>
+    <title>Caixa - Troco</title>
+</head>
+<body>
+
+<script>
+    
+    var valorCompra = parseFloat(prompt("Digite o valor da compra:"));
+    var valorPago = parseFloat(prompt("Digite o valor pago:"));
+
+
+    var troco = valorPago - valorCompra;
+
+    
+    var nota100 = 0;
+    var nota10 = 0;
+    var nota1 = 0;
+
+    var restante = troco;
+
+
+    if (restante >= 100) {
+        nota100 = parseInt(restante / 100);
+        restante = restante % 100;
+    }
+
+    if (restante >= 10) {
+        nota10 = parseInt(restante / 10);
+        restante = restante % 10;
+    }
+
+
+    if (restante >= 1) {
+        nota1 = parseInt(restante);
+    }
+
+    document.write("Valor da compra: R$ " + valorCompra + "<br>");
+    document.write("Valor pago: R$ " + valorPago + "<br>");
+    document.write("Troco: R$ " + troco + "<br><br>");
+
+    document.write("Notas de 100: " + nota100 + "<br>");
+    document.write("Notas de 10: " + nota10 + "<br>");
+    document.write("Notas de 1: " + nota1 + "<br>");
+</script>
+
+</body>
+</html>

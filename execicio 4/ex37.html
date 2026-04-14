@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dias vividos</title>
+</head>
+<body>
+
+<script>
+
+    var anos = parseFloat(prompt("Digite quantos anos você tem:"));
+    var meses = parseFloat(prompt("Digite quantos meses você tem:"));
+    var dias = parseFloat(prompt("Digite quantos dias você tem:"));
+
+    var totalDias = (anos * 365) + (meses * 30) + dias;
+
+    document.write("Idade informada: " + anos + "anos," + meses + " meses e, " + dias + " dias<br><br>");
+    document.write("Você já viveu aproximadamente:" + totalDias + " dias.");
+</script>
+
+</body>
+</html>
